@@ -19,6 +19,9 @@ export function Transparency() {
           </div>
         </div>
 
+        {/* The live figures come first, then the detail behind them. */}
+        <FundraisingTracker className="mt-12" />
+
         <div className="mt-12 max-w-2xl" data-reveal>
           <h3 className="label-caps text-sage">
             Financial summary
@@ -36,8 +39,6 @@ export function Transparency() {
             <LedgerTable />
           </div>
         </div>
-
-        <FundraisingTracker className="mt-12" />
 
         <ul className="mt-10 grid gap-x-12 border-t border-forest/15 sm:grid-cols-2">
           {initiative.ledgerRules.map((rule) => (
