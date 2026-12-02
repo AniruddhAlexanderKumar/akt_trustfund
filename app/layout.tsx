@@ -34,9 +34,10 @@ export const metadata: Metadata = {
   keywords: [
     'Late Dr. Anil Kumar Thakur',
     'Anil Kumar Thakur memorial initiative',
-    'education support Jamshedpur',
-    'student education sponsorship Jharkhand',
-    '₹50,000 education initiative',
+    'Thakur Nursing Home',
+    'nursing home support Jamshedpur',
+    'medical equipment fundraising Jharkhand',
+    '₹20,000 initiative',
     'charitable initiative Jamshedpur',
   ],
   applicationName: site.name,

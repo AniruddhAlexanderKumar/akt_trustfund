@@ -14,7 +14,7 @@ repository, which is the access control for the ledger.
 1. **Verified only.** An entry is published only when it has `"verified": true`
    and a `"verifiedOn"` date. Anything else is ignored by the site.
 2. **No personal data.** Never store a donor's phone number, email address, UPI
-   ID, bank account number, transaction identifier, address or any student's
+   ID, bank account number, transaction identifier, address or any patient's
    details here. Anonymous donors are labelled `"Anonymous"` (add a reference,
    such as `"Anonymous contributor 01"`, if there are several); a donor's name may
    be used only if they have asked to be named.

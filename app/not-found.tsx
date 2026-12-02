@@ -18,7 +18,7 @@ export default function NotFound() {
         </h1>
         <p className="body-copy mt-7 measure">
           The address you followed may have changed. The website now describes the foundation&rsquo;s
-          first initiative: raising ₹50,000 to support one student&rsquo;s education in Jamshedpur.
+          first initiative: raising ₹20,000 to keep the Thakur Nursing Home running in Jamshedpur.
         </p>
         <div className="mt-10 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:gap-4">
           <Cta href="/" variant="dark">

@@ -51,7 +51,7 @@ export function InitiativeProgress({
         aria-valuemax={target}
         aria-valuenow={raised}
         aria-valuetext={`${formatINR(raised)} raised of ${formatINR(target)}`}
-        aria-label="Contributions received towards the ₹50,000 target"
+        aria-label={`Contributions received towards the ${formatINR(target)} target`}
         className={`mt-4 h-1 w-full ${dark ? 'bg-ivory/15' : 'bg-forest/12'}`}
       >
         <div

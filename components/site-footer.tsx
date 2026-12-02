@@ -32,7 +32,7 @@ export function SiteFooter() {
               {site.tagline}
             </p>
             <p className="mt-4 text-small leading-relaxed text-ivory/70">
-              First initiative: raising ₹50,000 for one student’s education.
+              First initiative: raising ₹20,000 to keep the Thakur Nursing Home running.
             </p>
             <p className="mt-3 text-small">{site.locationFull}</p>
             <ul className="mt-4 space-y-2 text-small">

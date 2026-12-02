@@ -8,18 +8,18 @@
 
 export const initiative = {
   eyebrow: 'First initiative',
-  headline: 'One Student. A Better Educational Opportunity.',
-  targetAmount: 50000,
+  headline: 'Keeping the Thakur Nursing Home Running.',
+  targetAmount: 20000,
   location: 'Jamshedpur, Jharkhand, India',
 
   intro: [
-    'The foundation’s first initiative is to raise ₹50,000 to cover the educational expenses of one financially disadvantaged student in Jamshedpur, Jharkhand.',
-    'The student is at school, and a year of fees, books and examination charges is more than the household can absorb. The fund is meant to cover those costs, so that the decision to stop studying is not made for want of money.',
-    'Contributions are arranged directly with the family member coordinating the initiative — there is no payment gateway or donation button on this website — and every contribution is verified and published in the ledger before it is counted towards the target.',
+    'The foundation’s first initiative is to raise ₹20,000 to keep the Thakur Nursing Home in Jamshedpur open — the small nursing home where Dr. Thakur practised, and which now risks having to shut its doors.',
+    'A small nursing home lives on small margins. The equipment it depends on every day is ageing, and repairs, servicing and spare parts have become costs the home can no longer absorb on its own. There is no dramatic crisis — only the quiet arithmetic of a clinic whose machines are older than its income can carry. Without help, closing becomes a matter of when, not whether.',
+    'The fund exists to change that arithmetic: to repair what can be repaired, replace what cannot, and buy the nursing home time to keep treating patients. Contributions are arranged directly with the family member coordinating the initiative — there is no payment gateway or donation button on this website — and every contribution is verified and published in the ledger before it is counted towards the target.',
   ],
 
   processHeading: 'How it works',
-  processTitle: 'From a contribution to a paid fee.',
+  processTitle: 'From a contribution to a working machine.',
   process: [
     {
       title: 'A contribution is made',
@@ -30,8 +30,8 @@ export const initiative = {
       body: 'The amount is matched to a bank or UPI record before it is counted towards the target.',
     },
     {
-      title: 'The expense is confirmed',
-      body: 'The school or provider confirms that the fees, books or examination charges are current and payable.',
+      title: 'The need is confirmed',
+      body: 'The nursing home confirms what is needed — a repair, a service, a replacement part — and the cost is checked against an invoice or quotation.',
     },
     {
       title: 'Paid, then published',
@@ -40,27 +40,27 @@ export const initiative = {
   ],
 
   useOfFundsIntro:
-    'Every rupee of this first initiative is directed towards the selected student’s verified educational expenses.',
+    'Every rupee of this first initiative goes towards the equipment and upkeep that keep the nursing home open and treating patients.',
   useOfFunds: [
     {
-      title: 'School fees',
-      body: 'Term and tuition fees at the school the student attends.',
+      title: 'Repairs and servicing',
+      body: 'Bringing failing equipment back into working order, and keeping working equipment safe.',
     },
     {
-      title: 'Books and learning materials',
-      body: 'Textbooks, stationery and study materials.',
+      title: 'Spare parts',
+      body: 'The parts that wear out with use — usually a fraction of the cost of a new machine.',
     },
     {
-      title: 'Examination fees',
-      body: 'School, board or qualifying examination fees.',
+      title: 'Replacement equipment',
+      body: 'Where a machine cannot economically be repaired, a replacement the home could not otherwise afford.',
     },
     {
-      title: 'Other educational costs',
-      body: 'Costs clearly connected to the student continuing their education, and which can be verified.',
+      title: 'Technician visits',
+      body: 'Call-out fees and servicing contracts for the machines a nursing home cannot function without.',
     },
   ],
   useOfFundsNote:
-    'Where possible, payments go directly to the school or provider rather than in cash. Nothing is released without verification.',
+    'Where possible, payments go directly to the supplier, engineer or provider rather than in cash. Nothing is released without verification.',
 
   transparencyIntro:
     'Every figure for this first initiative comes from verified entries. Nothing is counted towards the total until a contribution has been received and confirmed.',
@@ -71,24 +71,24 @@ export const initiative = {
     'The running balance is calculated from the entries above it, so the table reconciles to the totals.',
   ],
 
-  beneficiaryIntro: 'The student will be selected on the basis of:',
-  beneficiaryCriteria: [
+  homeIntro: 'The fund exists for one place: the Thakur Nursing Home in Jamshedpur.',
+  homePoints: [
     {
-      title: 'Financial need',
-      body: 'Household circumstances that would otherwise end the student’s education.',
+      title: 'The machines are ageing',
+      body: 'The equipment a small nursing home leans on every day is older than the margins that would replace it.',
     },
     {
-      title: 'Educational circumstances',
-      body: 'Where the student is in their schooling, and what is needed to continue.',
+      title: 'The patients are local',
+      body: 'For many who are treated there, it is the nearest place to be seen. If it closes, the nearest care moves further away, and costs more.',
     },
     {
-      title: 'Verification of expenses',
-      body: 'Confirmation from the school or provider that the costs are real, current and payable.',
+      title: 'A closure is permanent',
+      body: 'A nursing home that shuts down rarely reopens. Its equipment scatters, its staff move on, and a neighbourhood loses a place of care.',
     },
   ],
 
-  beneficiaryPrivacy:
-    'The student’s identity is protected. No name, photograph, school, address or document is published without consent from a parent or guardian, and any account of the outcome will be anonymised.',
+  homePrivacy:
+    'The nursing home is named because the initiative exists for it. Patients are not: no patient record, identity or photograph will appear on this website, and the ledger publishes equipment costs only, verified against invoices.',
 
   legalHeading: 'What this initiative is — and is not.',
   legalIntro:
@@ -101,8 +101,8 @@ export const initiative = {
   ],
 
   finalCta: {
-    heading: "HELP US FUND ONE STUDENT'S EDUCATION.",
-    body: 'The foundation’s first initiative is to raise ₹50,000 for one student. Every verified contribution moves them closer to an education they might otherwise go without.',
+    heading: 'HELP KEEP THE THAKUR NURSING HOME RUNNING.',
+    body: 'The first initiative is to raise ₹20,000 towards the machines and maintenance that keep it open. Every verified contribution is a little more time for a small nursing home that is still doing its work.',
     primary: { label: 'Enquire About Contributing', href: '/#contact' },
   },
 } as const
@@ -113,7 +113,7 @@ const inr = new Intl.NumberFormat('en-IN', {
   maximumFractionDigits: 0,
 })
 
-/** Formats a whole-rupee amount for display, e.g. 50000 → "₹50,000". */
+/** Formats a whole-rupee amount for display, e.g. 20000 → "₹20,000". */
 export function formatINR(amount: number): string {
   return inr.format(Math.round(amount))
 }

@@ -54,9 +54,9 @@ export default function PrivacyPage() {
           published.
         </p>
         <p>
-          The identity of the student supported by the initiative is not published. No name,
-          photograph, school, address or document relating to a student appears on this website
-          without appropriate consent from a parent or guardian.
+          The nursing home is named on this website because the initiative exists for it. Patients
+          are not named or described. No patient record, identity or photograph appears on this
+          website, and nothing about a patient&rsquo;s care is disclosed.
         </p>
       </LegalSection>
 

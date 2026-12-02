@@ -6,7 +6,7 @@ export function FinancialSummaryTable() {
   const rows = [
     { label: 'Fundraising target', value: initiative.targetAmount },
     { label: 'Contributions received', value: ledger.totals.contributed },
-    { label: 'Educational expenditure', value: ledger.totals.spent },
+    { label: 'Equipment and maintenance', value: ledger.totals.spent },
     { label: 'Remaining target', value: ledger.totals.remainingTarget },
   ]
 
@@ -14,8 +14,8 @@ export function FinancialSummaryTable() {
     <div className="border border-forest/15 bg-white">
       <table className="w-full border-collapse text-left">
         <caption className="sr-only">
-          Financial category and amount: target, contributions received, educational expenditure and
-          remaining target.
+          Financial category and amount: target, contributions received, expenditure on equipment
+          and maintenance, and remaining target.
         </caption>
         <thead>
           <tr className="border-b border-forest/20 bg-ivory/70">

@@ -42,6 +42,9 @@ export function Memory() {
               </p>
             ))}
           </div>
+          <p className="mt-8 font-serif heading-4 italic text-walnut" data-reveal>
+            {memory.signOff}
+          </p>
         </div>
       </div>
     </section>

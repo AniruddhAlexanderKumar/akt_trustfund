@@ -19,7 +19,7 @@ export function Campaign() {
           </div>
         </div>
 
-        {/* How the money moves from a contributor to the student */}
+        {/* How the money moves from a contributor to the nursing home */}
         <div
           className="mt-16 grid gap-10 border-t border-forest/15 pt-10 lg:grid-cols-12 lg:gap-16"
           data-reveal

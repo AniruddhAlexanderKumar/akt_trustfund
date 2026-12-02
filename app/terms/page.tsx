@@ -15,8 +15,8 @@ export default function TermsPage() {
       <LegalSection heading="Purpose of this website">
         <p>
           This website provides information about the first initiative of The Late Dr. Anil Kumar
-          Thakur Foundation: raising ₹50,000 to support the education of one student in Jamshedpur,
-          Jharkhand.
+          Thakur Foundation: keeping the Thakur Nursing Home running in Jamshedpur, Jharkhand, by
+          raising ₹20,000 towards equipment and maintenance.
         </p>
       </LegalSection>
 
@@ -27,8 +27,8 @@ export default function TermsPage() {
           anywhere on this website.
         </p>
         <p>
-          Nothing on this website constitutes an offer of a scholarship, an award, employment, a
-          donation facility, a tax deduction or a contractual commitment.
+          Nothing on this website constitutes an offer of employment, a donation facility, a tax
+          deduction or a contractual commitment.
         </p>
       </LegalSection>
 
